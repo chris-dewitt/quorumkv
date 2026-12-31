@@ -1,0 +1,17 @@
+quorumkv
+Copyright 2026 Christopher Noxon DeWitt
+
+Licensed under the Apache License, Version 2.0. See LICENSE for the full text.
+
+This project is built on third-party libraries that carry their own terms. The
+Apache-2.0 grant above covers this project's own source, not theirs:
+
+  github.com/hashicorp/raft            Mozilla Public License 2.0
+  github.com/hashicorp/raft-boltdb/v2  Mozilla Public License 2.0
+  go.etcd.io/bbolt                     MIT License
+
+MPL-2.0 is a file-level copyleft license: those files stay under MPL-2.0, and
+anyone redistributing a modified copy of them must offer their source. See
+go.mod for the complete dependency set, indirect dependencies included.
+
+No trademark rights are granted by the Apache License 2.0.
