@@ -54,3 +54,11 @@ Stopping two prevents new commits. Restart at least two intact nodes to restore 
 TestCluster runs independent Raft instances in one process with real TCP, temporary disks and HTTP test servers. It stops the leader, verifies the old value on the new leader, rejoins the old node, forces snapshots, writes again, restarts all nodes and checks majority loss. BenchmarkPut times serial HTTP overwrites of one key on a live trio, including client overhead. Elections and teardown are outside the timed loop.
 
 Local educational use only. No authentication, TLS, transactions, multi-region support, automatic repair or protection from malicious peers. Read [design](DESIGN.md) before interpreting results.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+This project's own source is Apache-2.0. It builds on HashiCorp Raft and
+raft-boltdb, which are Mozilla Public License 2.0, and bbolt, which is MIT;
+those keep their own terms.
